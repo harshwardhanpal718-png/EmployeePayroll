@@ -1,0 +1,5 @@
+ID,Name,Email,Phone,Department,Type,Salary,Net Salary
+1001,Rajesh Kumar,rajesh@comp.com,9876543210,IT,Permanent,75000.00,67500.00
+1002,Priya Sharma,priya@comp.com,9876543211,HR,Permanent,65000.00,58500.00
+1003,Amit Verma,amit@comp.com,9876543212,Marketing,Contract,40000.00,36000.00
+1004,Sneha Patel,sneha@comp.com,9876543213,Finance,Intern,25000.00,22500.00

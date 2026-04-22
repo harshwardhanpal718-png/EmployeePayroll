@@ -1,0 +1,62 @@
+========================================
+       EMPLOYEE PAYROLL REPORT
+========================================
+Date: 2026-04-22
+Total Employees: 4
+========================================
+
+----------------------------------------
+ID: 1001
+Name: Harshwardhan Pal
+Email: harshwardhanpal3@gmail.com
+Phone: 8709080584
+Department: IT
+Type: Permanent
+Basic Salary: ₹8000000.00
+Attendance Days: 0
+Bonus: ₹0.00
+Tax: ₹800000.00
+Net Salary: ₹7200000.00
+----------------------------------------
+----------------------------------------
+ID: 1002
+Name: Yash Raj
+Email: yashrah5@gmail.com
+Phone: 6299209918
+Department: HR
+Type: Permanent
+Basic Salary: ₹1000000.00
+Attendance Days: 0
+Bonus: ₹0.00
+Tax: ₹100000.00
+Net Salary: ₹900000.00
+----------------------------------------
+----------------------------------------
+ID: 1003
+Name: Shashijant Raj
+Email: shashiraj82gmail.com
+Phone: 7739146410
+Department: Marketing
+Type: Permanent
+Basic Salary: ₹800000.00
+Attendance Days: 0
+Bonus: ₹0.00
+Tax: ₹80000.00
+Net Salary: ₹720000.00
+----------------------------------------
+----------------------------------------
+ID: 1004
+Name: Indrajit
+Email: ind767@gmail.com
+Phone: 7061661897
+Department: Marketing
+Type: Contract
+Basic Salary: ₹690000.00
+Attendance Days: 0
+Bonus: ₹0.00
+Tax: ₹69000.00
+Net Salary: ₹621000.00
+----------------------------------------
+
+TOTAL MONTHLY PAYROLL: ₹9441000.0
+========================================

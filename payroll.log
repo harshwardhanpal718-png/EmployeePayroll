@@ -1,0 +1,22 @@
+Apr 22, 2026 10:15:31 AM Employee addPerformanceReview
+INFO: Performance review added for Rajesh Kumar - Rating: 5
+Apr 22, 2026 10:15:31 AM Employee addPerformanceReview
+INFO: Performance review added for Priya Sharma - Rating: 4
+Apr 22, 2026 10:15:31 AM Employee addPerformanceReview
+INFO: Performance review added for Sneha Patel - Rating: 5
+Apr 22, 2026 10:15:31 AM AttendanceRecord markAttendance
+INFO: Attendance marked for employee 1001 on 2026-04-21
+Apr 22, 2026 10:15:31 AM AttendanceRecord markAttendance
+INFO: Attendance marked for employee 1002 on 2026-04-21
+Apr 22, 2026 10:15:31 AM AttendanceRecord markAttendance
+INFO: Attendance marked for employee 1003 on 2026-04-21
+Apr 22, 2026 10:15:31 AM PayrollSystem addEmployee
+INFO: Employee added: Rajesh Kumar (ID: 1001)
+Apr 22, 2026 10:15:31 AM PayrollSystem addEmployee
+INFO: Employee added: Priya Sharma (ID: 1002)
+Apr 22, 2026 10:15:31 AM PayrollSystem addEmployee
+INFO: Employee added: Amit Verma (ID: 1003)
+Apr 22, 2026 10:15:31 AM PayrollSystem addEmployee
+INFO: Employee added: Sneha Patel (ID: 1004)
+Apr 22, 2026 10:18:23 AM PayrollSystem addEmployee
+INFO: Employee added: harshit (ID: 7568)
